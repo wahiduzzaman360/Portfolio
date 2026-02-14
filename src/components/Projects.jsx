@@ -20,8 +20,6 @@ const Projects = () => {
                     border: "2px solid yellow",
                     boxShadow: "5px 5px 10px 10px rgba(101, 175, 10, 0.5)",
                   }}
-                  data-aos="flip-right"
-                  data-aos-duration="1000"
                 >
                   <div
                     className="img"
@@ -38,7 +36,7 @@ const Projects = () => {
                       alt="..."
                       style={{
                         width: "250px",
-                        height: "200px ",
+                        height: "180px ",
                         border: "2px solid yellow",
                         borderRadius: "10px",
                       }}

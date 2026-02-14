@@ -12,9 +12,9 @@ const Home = () => {
   useEffect(() => {
     const options = {
       strings: ["welcome to my profile", "my name is wahiduzzaman",
-        "I'm full stack developer", "Android Developer (React Native)"],
-      typeSpeed: 50,
-      backSpeed: 50,
+        "I'm full stack developer"],
+      typeSpeed: 100,
+      backSpeed: 100,
       loop: true
     }
 
@@ -30,17 +30,15 @@ const Home = () => {
 
   return (
     <div className="container home" id="home">
-      <div className="left" data-aos="fade-up-right"
-        data-aos-duration="1000">
+      <div className="left">
         <h1 ref={typedRef}></h1>
-        <a href={pdf} download="zaman.pdf" className="btn btn-outline-warning my-3">
-          Download Resume
-        </a>
       </div>
       <div className="right">
-        <div className="img" data-aos="fade-up-left"
-          data-aos-duration="1000">
+        <div className="img">
           <img src={`/assets/${hero.imgSrc}`} alt="hero" />
+          <a href={pdf} download="zaman.pdf" className="btn btn-outline-warning">
+            Download Resume
+          </a>
         </div>
       </div>
     </div>
